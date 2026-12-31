@@ -7,14 +7,14 @@ name = "mcp-delta"
 version = "0.1.0"
 description = "Zero-dependency progressive disclosure, cursor diffing, and coalescing TTL cache primitives for MCP and AI agent tools."
 readme = "README.md"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{name = "nemr"}]
 keywords = ["mcp", "ai-agents", "token-optimization", "delta", "cache"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",

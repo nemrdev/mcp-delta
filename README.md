@@ -54,6 +54,16 @@ Measured output (synthetic multi-plugin server health payload; token estimate is
 | Delta (1 field changed) | 128 | 32.0 | 90.9% |
 | Delta (no change) | 74 | 18.5 | 94.7% |
 
+## Examples
+
+- [`examples/demo_agent_loop.py`](examples/demo_agent_loop.py) — Zero-dependency runnable demo combining `CoalescingCache`, `DeltaTracker`, `DetailLevel`, and `apply_budget` across three polling turns:
+
+  ```bash
+  PYTHONPATH=src python examples/demo_agent_loop.py
+  ```
+
+- [`examples/fastmcp_server.py`](examples/fastmcp_server.py) — Drop-in `@mcp.tool()` example for the official Python `mcp` / `FastMCP` SDK (`mcp-delta` itself still has zero runtime dependencies).
+
 ## Development
 
 ```bash

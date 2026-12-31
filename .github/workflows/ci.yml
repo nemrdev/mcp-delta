@@ -24,3 +24,9 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m mcp_delta.benchmark
+      - name: Run zero-dependency agent loop example
+        env:
+          PYTHONPATH: src
+        run: python examples/demo_agent_loop.py
+      - name: Syntax-check FastMCP example
+        run: python -m py_compile examples/fastmcp_server.py
