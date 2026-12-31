@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-delta"
-version = "0.1.0"
+version = "0.1.1"
 description = "Zero-dependency progressive disclosure, cursor diffing, and coalescing TTL cache primitives for MCP and AI agent tools."
 readme = "README.md"
 license = "MIT"
@@ -15,18 +15,27 @@ keywords = ["mcp", "ai-agents", "token-optimization", "delta", "cache"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
-  "Topic :: Software Development :: Libraries",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
 ]
 
 [project.urls]
 Homepage = "https://github.com/nemrdev/mcp-delta"
 Repository = "https://github.com/nemrdev/mcp-delta"
 Issues = "https://github.com/nemrdev/mcp-delta/issues"
+Changelog = "https://github.com/nemrdev/mcp-delta/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+mcp_delta = ["py.typed"]

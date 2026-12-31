@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.1 - 2026-12-31
+
+- Added PEP 561 `py.typed` marker and `Typing :: Typed` classifier for downstream type checkers.
+- Updated `pyproject.toml` to PEP 639 (`setuptools>=77`, `license = "MIT"`, `license-files = ["LICENSE"]`, `package-data`, `Changelog` URL).
+- Added runnable `examples/demo_agent_loop.py` and FastMCP drop-in `examples/fastmcp_server.py`.
+- Updated `README.md` with PyPI badges, `pip install` / `uv add` commands, API reference table, and PyPI-safe absolute GitHub links.
+- Hardened `.github/workflows/publish.yml` with `twine check --strict`, `py.typed` wheel verification, and clean-venv install smoke test for Trusted Publishing.
+- Added packaging integrity tests (`tests/test_packaging.py`).
+
 ## 0.1.0 - 2026-12-31
 
 - Added `DetailLevel`, `ProgressiveEnvelope`, `project_fields`, and `apply_budget` for tiered responses and deterministic UTF-8 JSON byte budgets.
