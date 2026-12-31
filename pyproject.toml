@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-delta"
-version = "0.1.1"
-description = "Zero-dependency progressive disclosure, cursor diffing, and coalescing TTL cache primitives for MCP and AI agent tools."
+version = "0.2.0"
+description = "Zero-dependency stdio delta proxy, CLI, and Python primitives to stop MCP tools from wasting context window."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{name = "nemr"}]
-keywords = ["mcp", "ai-agents", "token-optimization", "delta", "cache"]
+keywords = ["mcp", "mcp-proxy", "cli", "ai-agents", "token-optimization", "delta", "cache"]
 classifiers = [
   "Development Status :: 3 - Alpha",
   "Intended Audience :: Developers",
@@ -24,6 +24,9 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Python Modules",
   "Typing :: Typed",
 ]
+
+[project.scripts]
+mcp-delta = "mcp_delta.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/nemrdev/mcp-delta"

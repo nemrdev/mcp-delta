@@ -101,5 +101,9 @@ def format_markdown_table(results: list[dict[str, Any]]) -> str:
     return "\n".join(lines)
 
 
-if __name__ == "__main__":
+def main() -> None:
     print(format_markdown_table(run_benchmark()))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0 - 2026-12-31
+
+- Added `StdioDeltaProxy` and `ProxyStats` (`mcp_delta.proxy`) — zero-dependency JSON-RPC stdio proxy that diffs repeated MCP `tools/call` outputs, enforces optional UTF-8 byte caps, passes errors/`isError: true` untouched, and guarantees zero payload inflation.
+- Added `mcp-delta` CLI (`wrap`, `diff`, `budget`, `bench`) and `python -m mcp_delta` entry point.
+- Added cross-agent skill [`skills/mcp-delta/SKILL.md`](skills/mcp-delta/SKILL.md) for Claude Code, Codex, Cursor, and Antigravity.
+- Added light/dark SVG wordmarks (`docs/assets/logo-light.svg`, `docs/assets/logo-dark.svg`) and expanded `README.md`.
+- Added unit and real-subprocess pipe tests (`tests/test_proxy.py`, `tests/test_cli.py`).
+
 ## 0.1.1 - 2026-12-31
 
 - Added PEP 561 `py.typed` marker and `Typing :: Typed` classifier for downstream type checkers.

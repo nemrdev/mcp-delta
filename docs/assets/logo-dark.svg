@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" width="380" height="84" role="img" aria-label="mcp-delta">
+  <rect x="6" y="10" width="64" height="64" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <path d="M38 22L56 56H20L38 22Z" fill="none" stroke="#34D399" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M31 49H45" stroke="#6EE7B7" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="86" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="40" font-weight="700" fill="#F8FAFC">mcp-<tspan fill="#34D399">delta</tspan></text>
+</svg>

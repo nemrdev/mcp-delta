@@ -23,7 +23,9 @@ jobs:
       - name: Run benchmark smoke test
         env:
           PYTHONPATH: src
-        run: python -m mcp_delta.benchmark
+        run: |
+          python -m mcp_delta.benchmark
+          python -m mcp_delta bench
       - name: Run zero-dependency agent loop example
         env:
           PYTHONPATH: src
